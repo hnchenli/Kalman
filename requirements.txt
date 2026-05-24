@@ -1,0 +1,8 @@
+filterpy
+jupyter
+ipywidgets
+notebook
+sympy
+numpy
+scipy
+matplotlib
